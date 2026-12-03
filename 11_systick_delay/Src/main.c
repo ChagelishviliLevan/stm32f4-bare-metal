@@ -13,7 +13,7 @@ int main(void)
 	while(1)
 	{
 
-		printf("Andro Ylea");
+		printf("Hi there");
 		systickDelayMs(1000);
 	}
 
